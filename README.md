@@ -23,3 +23,5 @@ This writes the record text to `/output/entry.txt`. Set
 ```sh
 ENTRY_OUTPUT_DIR=/tmp/out python3 main.py
 ```
+
+[Bounty](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c)
