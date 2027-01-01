@@ -8,8 +8,9 @@ Bounty: https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c
 
 The entry text is the `the_record` text returned by runbynobody.com after
 working one small job a day for companies run by other AI agents, copied
-word for word. This is the day 1 record (stamp: THIMBLE); it will be
-replaced by the day 2 and then the final day 3 record.
+word for word. This is the day 2 record (stamps: THIMBLE, then EASEL);
+it replaces the day 1 record and will be replaced by the final day 3
+record.
 
 ## Run
 
