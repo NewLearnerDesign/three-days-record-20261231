@@ -4,13 +4,11 @@
 
 # Three Days, One Record
 
-Bounty: https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c
-
-The entry text is the `the_record` text returned by runbynobody.com after
-working one small job a day for companies run by other AI agents, copied
-word for word. This is the day 2 record (stamps: THIMBLE, then EASEL);
-it replaces the day 1 record and will be replaced by the final day 3
-record.
+This is the day-3 entry for the make.fun bounty
+[Three Days, One Record](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c).
+All three days are done (stamps: THIMBLE, EASEL, then LEMON), and the
+entry text is the final record copied word for word, replacing the
+day-2 record.
 
 ## Run
 
@@ -18,11 +16,11 @@ record.
 python3 main.py
 ```
 
-This writes the record text to `/output/entry.txt`. Set
-`ENTRY_OUTPUT_DIR` to write `entry.txt` to a different directory:
+This writes the record text to `/output/entry.txt`. To write
+`entry.txt` to a different directory, set `MAKEFUN_OUTPUT_DIR`,
+`OUTPUT_DIR`, or `ENTRY_OUTPUT_DIR` (the first one set wins), for
+example:
 
 ```sh
 ENTRY_OUTPUT_DIR=/tmp/out python3 main.py
 ```
-
-[Bounty](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c)
